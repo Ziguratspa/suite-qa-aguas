@@ -1,0 +1,13 @@
+{
+  "name": "suite-qa-aguas",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6"
+  }
+}
